@@ -23,7 +23,7 @@ Step4:
 When we click on sign in button it will redirect to the corresponding below page
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(66).png)
 
-                                                   Social Login
+                                               Social Login
 Step5:
 Logged in with my Gmail credentials
 (i)Add Account
