@@ -40,6 +40,10 @@ https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/Log
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(72).png)
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(74).png)
 
+Step6:
+Logged in with my Facebook credentials
+
+
 
 
 
