@@ -52,6 +52,7 @@ https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/Log
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(78).png)
 
 (ii)an email is sent when a button is clicked
+![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(76).png)
 
 
 
