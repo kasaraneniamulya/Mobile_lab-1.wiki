@@ -47,7 +47,9 @@ Logged in with my Facebook credentials
                                       Forgot password implementation
 Step7:
 (i)click on forgot password
-https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/source/LoginOAth/LoginApp/app/src/main/res/layout/forgotpassword_fragment.xml
+https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/LoginApp/app/src/main/res/layout/forgotpassword_fragment.xml
+https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/LoginApp/app/src/main/java/com/project/ase/loginapp/lostpassword.java
+
 
 
 
