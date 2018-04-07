@@ -27,7 +27,6 @@ When we click on sign in button it will redirect to the corresponding below page
 Step5:
 Logged in with my Gmail credentials
 (i)Add Account
-https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/LoginApp/app/src/main/java/com/project/ase/loginapp/Login.java
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(67).png)
 
 (ii)Gmail
