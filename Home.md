@@ -44,6 +44,9 @@ Logged in with my Facebook credentials
 ![](https://github.com/kasaraneniamulya/Mobile_lab-1/blob/master/documentation/Screenshot%20(75).png)
 
 
+                                      Forgot password implementation
+Step7:
+(i)click on forgot password
 
 
 
