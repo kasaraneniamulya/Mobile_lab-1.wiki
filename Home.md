@@ -12,6 +12,7 @@ https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/Log
 Step2:
 Click on plus sign and get register by filling the below credentials
 https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/LoginApp/app/src/main/res/layout/fragment_registration.xml
+https://github.com/kasaraneniamulya/Mobile_lab1/blob/master/source/LoginOAth/LoginApp/app/src/main/java/com/project/ase/loginapp/Registration.java
 
 
 
